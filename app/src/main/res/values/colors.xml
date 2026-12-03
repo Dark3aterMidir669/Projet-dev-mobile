@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml -->
+<resources>
+    <!-- Couleurs principales -->
+    <color name="primary_dark">#0F172A</color>      <!-- Bleu nuit profond (Header / Titres) -->
+    <color name="primary">#1E3A8A</color>           <!-- Bleu océan moderne -->
+    <color name="accent">#F97316</color>            <!-- Orange corail (Boutons d'action / Prix) -->
+    <color name="accent_soft">#FFF7ED</color>       <!-- Fond doux pour badges -->
+
+    <!-- Arrière-plans & Surfaces -->
+    <color name="bg_screen">#F1F5F9</color>         <!-- Gris perle léger (fait ressortir les cartes) -->
+    <color name="surface_card">#FFFFFF</color>      <!-- Blanc pur pour les cartes -->
+    <color name="border_subtle">#E2E8F0</color>     <!-- Bordure fine des champs -->
+
+    <!-- Textes & États -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="status_confirmed_bg">#DCFCE7</color>
+    <color name="status_confirmed_text">#15803D</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_text">#B45309</color>
+</resources>

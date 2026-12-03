@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_tri_date"
+        android:orderInCategory="1"
+        android:title="@string/menu_tri_date" />
+    <item
+        android:id="@+id/action_tri_budget"
+        android:orderInCategory="2"
+        android:title="@string/menu_tri_budget" />
+    <item
+        android:id="@+id/action_tri_destination"
+        android:orderInCategory="3"
+        android:title="@string/menu_tri_destination" />
+    <item
+        android:id="@+id/action_apropos"
+        android:orderInCategory="4"
+        android:title="@string/menu_apropos" />
+</menu>

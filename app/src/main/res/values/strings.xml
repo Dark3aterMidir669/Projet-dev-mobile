@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voyage Planner</string>
+
+    <!-- Général -->
+    <string name="ok">OK</string>
+    <string name="annuler">Annuler</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="modifier">Modifier</string>
+    <string name="supprimer">Supprimer</string>
+    <string name="actions">Actions</string>
+    <string name="oui">Oui</string>
+    <string name="non">Non</string>
+    <string name="confirmer_suppression">Confirmation</string>
+
+    <!-- Liste des voyages -->
+    <string name="hint_recherche">Rechercher une destination…</string>
+    <string name="aucun_voyage">Aucun voyage pour le moment.\nAppuyez sur « Nouveau voyage » pour commencer.</string>
+    <string name="nouveau_voyage">Nouveau voyage</string>
+    <string name="menu_tri_date">Trier par date de départ</string>
+    <string name="menu_tri_budget">Trier par budget</string>
+    <string name="menu_tri_destination">Trier par destination</string>
+    <string name="menu_apropos">À propos</string>
+    <string name="apropos_message">Voyage Planner v1.0\nPlanification de voyages et gestion des itinéraires.\nProjet Android – EMSI.</string>
+    <string name="statut_avenir">À venir</string>
+    <string name="statut_encours">En cours</string>
+    <string name="statut_termine">Terminé</string>
+    <string name="confirme">Confirmé</string>
+    <string name="en_attente">En attente</string>
+    <string name="confirmer_suppression_voyage">Supprimer le voyage « %1$s » et toutes ses étapes ?</string>
+    <string name="voyage_supprime">Voyage supprimé</string>
+
+    <!-- Formulaire voyage -->
+    <string name="modifier_voyage">Modifier le voyage</string>
+    <string name="label_destination">Destination</string>
+    <string name="hint_destination">Ex : Paris</string>
+    <string name="label_date_debut">Départ</string>
+    <string name="label_date_fin">Retour</string>
+    <string name="hint_date">jj/mm/aaaa</string>
+    <string name="label_budget">Budget (MAD)</string>
+    <string name="hint_budget">0</string>
+    <string name="label_transport">Moyen de transport</string>
+    <string name="label_type">Type de voyage</string>
+    <string name="type_loisir">Loisir</string>
+    <string name="type_affaires">Affaires</string>
+    <string name="type_famille">Famille</string>
+    <string name="cb_confirme">Voyage confirmé (réservations faites)</string>
+    <string name="sw_rappel">Me rappeler la veille du départ</string>
+    <string name="label_notes">Notes</string>
+    <string name="hint_notes">Documents, idées, contacts…</string>
+    <string name="label_photo">Photo du voyage</string>
+    <string name="prendre_photo">Prendre une photo</string>
+    <string name="photo_indisponible">Aucune application caméra disponible</string>
+    <string name="erreur_destination">Saisissez une destination (2 caractères minimum)</string>
+    <string name="erreur_date_debut">Choisissez la date de départ</string>
+    <string name="erreur_date_fin">Choisissez la date de retour</string>
+    <string name="erreur_dates">Le retour doit être le même jour ou après le départ</string>
+    <string name="erreur_budget">Budget invalide (nombre positif attendu)</string>
+    <string name="voyage_enregistre">Voyage enregistré</string>
+
+    <!-- Détail -->
+    <string name="row_dates">Dates</string>
+    <string name="row_budget">Budget</string>
+    <string name="row_transport">Transport</string>
+    <string name="row_type">Type</string>
+    <string name="row_statut">Statut</string>
+    <string name="row_rappel">Rappel</string>
+    <string name="row_notes">Notes</string>
+    <string name="dates_format">%1$s → %2$s (%3$d jours)</string>
+    <string name="meteo_titre">Météo actuelle à destination</string>
+    <string name="meteo_actualiser">Actualiser</string>
+    <string name="meteo_chargement">Chargement de la météo…</string>
+    <string name="meteo_resultat">%1$s : %2$s, %3$.1f °C, vent %4$.0f km/h</string>
+    <string name="erreur_reseau">Connexion impossible. Vérifiez votre accès Internet.</string>
+    <string name="erreur_ville">Destination introuvable pour la météo.</string>
+    <string name="erreur_serveur">Service météo indisponible (code %1$d).</string>
+    <string name="erreur_json">Réponse du service météo invalide.</string>
+    <string name="itineraire">Itinéraire</string>
+    <string name="aucune_etape">Aucune étape. Ajoutez votre première étape !</string>
+    <string name="ajouter_etape">Ajouter une étape</string>
+    <string name="partager">Partager</string>
+    <string name="partager_via">Partager l’itinéraire via</string>
+    <string name="partage_sujet">Mon voyage : %1$s</string>
+    <string name="partage_entete">Voyage : %1$s\nDu %2$s au %3$s\nBudget : %4$s\nTransport : %5$s\n\nÉtapes :</string>
+    <string name="partage_etape">• %1$s %2$s – %3$s (%4$s)</string>
+    <string name="partage_aucune_etape">(aucune étape pour le moment)</string>
+    <string name="menu_tester_notif">Tester la notification</string>
+    <string name="notif_test_envoyee">Notification de test envoyée</string>
+    <string name="notif_permission_refusee">Notifications refusées : le rappel ne s’affichera pas</string>
+
+    <!-- Notification -->
+    <string name="notif_channel">Rappels de voyage</string>
+    <string name="notif_channel_desc">Notification la veille du départ</string>
+    <string name="notif_title">Départ demain : %1$s</string>
+    <string name="notif_text">Pensez à vérifier vos documents et vos bagages !</string>
+
+    <!-- Étapes -->
+    <string name="nouvelle_etape">Nouvelle étape</string>
+    <string name="modifier_etape">Modifier l’étape</string>
+    <string name="label_titre">Titre</string>
+    <string name="hint_titre">Ex : Visite de la tour Eiffel</string>
+    <string name="label_lieu">Lieu</string>
+    <string name="hint_lieu">Adresse ou nom du lieu</string>
+    <string name="label_categorie">Catégorie</string>
+    <string name="label_date">Date</string>
+    <string name="label_heure">Heure</string>
+    <string name="hint_heure">hh:mm</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Détails, réservation, remarques…</string>
+    <string name="erreur_titre">Saisissez un titre pour l’étape</string>
+    <string name="erreur_date_etape">Choisissez la date de l’étape</string>
+    <string name="erreur_date_hors_voyage">La date doit être comprise entre le départ et le retour du voyage</string>
+    <string name="etape_enregistree">Étape enregistrée</string>
+    <string name="etape_supprimee">Étape supprimée</string>
+    <string name="confirmer_suppression_etape">Supprimer l’étape « %1$s » ?</string>
+    <string name="voir_carte">Voir sur la carte</string>
+    <string name="carte_indisponible">Aucune application de carte disponible</string>
+
+    <string-array name="transports">
+        <item>Avion</item>
+        <item>Train</item>
+        <item>Bus</item>
+        <item>Voiture</item>
+        <item>Bateau</item>
+    </string-array>
+
+    <string-array name="categories">
+        <item>Hébergement</item>
+        <item>Transport</item>
+        <item>Visite</item>
+        <item>Restaurant</item>
+        <item>Activité</item>
+        <item>Autre</item>
+    </string-array>
+</resources>
